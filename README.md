@@ -1,2 +1,0 @@
-# Logy
-Logy repository
